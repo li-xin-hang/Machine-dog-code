@@ -21,8 +21,8 @@
 
 ---
 
-<video controls width="100%" src="https://raw.githubusercontent.com/li-xin-hang/Machine-dog-code/main/video/demo_1.mp4"></video>
-
+[<video controls width="100%" src="https://raw.githubusercontent.com/li-xin-hang/Machine-dog-code/main/video/demo_1.mp4"></video>
+](https://github.com/user-attachments/assets/e90c9039-4c52-4189-97ea-93f638905eef)
 
 ## 📁 目录结构
 
